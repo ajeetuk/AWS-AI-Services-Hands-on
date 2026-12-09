@@ -82,6 +82,9 @@ Looks at images and finds objects, faces and emotions. No model to train. You pa
 
 ```python
 # Step 3. Amazon Rekognition (SEE: images)
+# Amazon Rekognition = SEE. It looks at images and finds objects, faces and emotions.
+# No model to train. You pay per image.
+
 # Connect to Rekognition
 rekognition = boto3.client("rekognition", region_name=REGION)
 ```
@@ -171,6 +174,9 @@ Use face comparison only with consent and a legal basis. Similarity is not proof
 
 Turns text into lifelike speech. Many voices and languages. Output: mp3, ogg, pcm.
 
+Amazon Polly = SPEAK. It turns text into lifelike speech in many voices and languages.
+Output formats: mp3, ogg or pcm.
+
 ```python
 # Step 4. Amazon Polly (SPEAK: text to speech)
 # Connect to Polly
@@ -236,6 +242,10 @@ for voice in voices:
 ## Step 5. Amazon Comprehend (UNDERSTAND: text)
 
 Finds meaning in text without training a model: language, sentiment, entities, key phrases, PII, syntax.
+
+Amazon Comprehend = UNDERSTAND TEXT. It finds language, sentiment, entities, key phrases, PII and syntax.
+
+No model to train.
 
 ```python
 # Step 5. Amazon Comprehend (UNDERSTAND: text)
