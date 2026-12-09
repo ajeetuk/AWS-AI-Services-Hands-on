@@ -55,7 +55,7 @@ from google.colab import userdata
 
 ```python
 # Read the keys from Colab Secrets
-os.environ["AWS_ACCESS_KEY_ID"]     = userdata.get("aws_access_key")
+os.environ["AWS_ACCESS_KEY_ID"] = userdata.get("aws_access_key")
 os.environ["AWS_SECRET_ACCESS_KEY"] = userdata.get("aws_secrets_key")
 ```
 
